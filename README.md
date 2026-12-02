@@ -17,6 +17,8 @@ No hay backend: los datos son de prueba, viven dentro de cada módulo y lo que h
 
 Requisitos: Node 20.19 o superior, y pnpm 12 (la versión que creó `node_modules`).
 
+Para servir el build bajo una subruta, compilar con `VITE_BASE=/subruta/ pnpm build`.
+
 ## Qué se puede probar
 
 | Dónde | Qué hace |
@@ -63,7 +65,7 @@ src/
   shared/              avisos, componentes y utilidades comunes
   styles/              tokens (colores, medidas) y estilos globales
   test/                utilidades de prueba
-docs/                  hero de Navidad, despliegue, créditos de las fotos y archivo de Cyber Top
+docs/                  hero de Navidad, créditos de las fotos y archivo de Cyber Top
 ```
 
 Reglas de la estructura:
@@ -118,11 +120,6 @@ Quien pide menos movimiento en su sistema ve la foto fija.
 
 La campaña anterior, Cyber Top (con los modelos que entraban caminando), quedó respaldada: ver
 [docs/archivo-cyber-top/](docs/archivo-cyber-top/README.md).
-
-## Publicar
-
-La demo se publica en una ruta oculta de la VPS: [docs/despliegue.md](docs/despliegue.md).
-`VITE_BASE=/<ruta>/ pnpm build` compila para esa subruta.
 
 ## Imágenes
 
